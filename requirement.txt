@@ -1,0 +1,12 @@
+
+---
+
+## ⚙️ Requirements
+
+- Python 3.10+
+- Ollama installed and running
+
+Install dependencies:
+
+```bash
+pip install gradio requests python-dotenv pypdf ollama
